@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netscan-cli"
+version = "2.1.0"
+description = "CLI network scanner for LAN discovery, historical diffing, live SOC monitoring, SYN/TLS probing, IPv6 NDP, and security auditing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["rich>=13.0", "scapy>=2.5"]
+
+[project.scripts]
+nt = "netscan:main"
+
+[tool.setuptools]
+py-modules = ["netscan"]
